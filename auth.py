@@ -136,7 +136,7 @@ def login_page():
     # Add cyber-themed graphics
     col1, col2, col3 = st.columns([1, 2, 1])
     with col2:
-        st.image("assets/images/login_image.png", use_column_width=True)
+        st.image("assets/image/login_image.png", use_column_width=True)
     
     # Login form
     with st.form("login_form"):
@@ -212,7 +212,7 @@ def register_page():
     # Registration image
     col1, col2, col3 = st.columns([1, 2, 1])
     with col2:
-        st.image("assets/images/register_image.png", use_column_width=True)
+        st.image("assets/image/register_image.png", use_column_width=True)
     
     # Registration form
     with st.form("register_form"):
