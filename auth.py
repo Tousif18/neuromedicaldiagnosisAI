@@ -123,10 +123,10 @@ def login_page():
     st.markdown(
         """
         <div class="auth-container">
-            <h1 class="auth-title">Secure Login</h1>
+            <h1 class="auth-title">Prototype Login</h1>
             <p class="auth-subtitle">Enter your credentials to access the system</p>
             <div class="auth-info">
-                <p>🔐 All connections are encrypted and secure</p>
+                <p>⚠️ Educational prototype only. Do not enter real or sensitive medical information.</p>
             </div>
         </div>
         """,
@@ -184,7 +184,7 @@ def login_page():
         """
         <div class="auth-footer">
             <p>Don't have an account? Click the Register button in the sidebar</p>
-            <p style="margin-top:5px; font-size:0.9em; color:#FF00FF;">NeurodiagnostAI © 2025 | Secure Authentication System v2.0</p>
+            <p style="margin-top:5px; font-size:0.9em; color:#FF00FF;">NeurodiagnostAI © 2025 | Prototype Authentication</p>
         </div>
         """,
         unsafe_allow_html=True
@@ -202,7 +202,7 @@ def register_page():
             <h1 class="auth-title">Create Account</h1>
             <p class="auth-subtitle">Join the future of medical diagnostics</p>
             <div class="auth-info">
-                <p>🔒 Your data is encrypted and protected</p>
+                <p>⚠️ Demo data is stored locally and is not protected for production use.</p>
             </div>
         </div>
         """,
