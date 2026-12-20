@@ -4,14 +4,14 @@
 NeurodiagnostAI is a comprehensive medical diagnosis web application powered by artificial intelligence. The application enables users to manage multiple individuals' medical records and receive ML-powered disease predictions with a futuristic cyberpunk user interface.
 
 ## Key Features
-- **User Authentication**: Secure login and registration system with data persistence
+- **User Authentication**: Basic prototype login and registration flow with local data persistence
 - **Multi-Profile Management**: Manage medical data for multiple individuals under a single account
 - **AI-Powered Diagnosis**: Advanced machine learning models (SVM, Logistic Regression, Random Forest) for disease prediction
 - **Multiple Disease Support**: Analysis for up to 20 different medical conditions
 - **Medical Record Management**: Upload and process medical data from various file formats (PDF, CSV, TXT, DOCX, JSON)
 - **Diagnostic History**: Track and analyze diagnosis results over time with visualizations
 - **Data Visualization**: Interactive and visually appealing representations of medical data
-- **Secure Local Storage**: All data stored securely on the local device
+- **Local File Storage**: User and application data are stored in local JSON files; this is not encrypted storage
 - **Futuristic Cyberpunk UI**: Modern, engaging user interface with neon aesthetics
 
 ## Technical Implementation
@@ -31,8 +31,8 @@ NeurodiagnostAI is a comprehensive medical diagnosis web application powered by 
 ### Installation
 1. Clone the repository
 ```
-git clone https://github.com/your-username/neurodiagnostai.git
-cd neurodiagnostai
+git clone https://github.com/Tousif18/neuromedicaldiagnosisAI.git
+cd neuromedicaldiagnosisAI
 ```
 
 2. Install required packages
@@ -47,7 +47,7 @@ streamlit run app.py
 
 4. Access the application in your web browser
 ```
-http://localhost:50005000
+http://localhost:8501
 ```
 
 ## User Workflow
@@ -70,10 +70,14 @@ http://localhost:50005000
 - **utils.py**: Utility functions and helpers
 
 ## Security Features
-- Password hashing for secure authentication
+- Passwords are hashed with SHA-256 in the current prototype; this is not production-grade password storage
 - Session-based user management
 - Data validation for all inputs
-- Secure local storage of sensitive medical information
+- Local JSON storage is used for demonstration data; do not use real or sensitive medical records
+
+## Security limitations
+
+This repository is an educational prototype, not a production medical-record system. The current authentication code uses unsalted SHA-256 password hashes, and application data is written to local JSON files. These choices are not suitable for protecting real accounts or sensitive health information. Do not enter real patient data or reuse passwords in this application.
 
 ## Disclaimer
 This application is for educational and demonstration purposes only. It is not intended to replace professional medical advice, diagnosis, or treatment. Always consult with qualified healthcare providers for any medical concerns.
